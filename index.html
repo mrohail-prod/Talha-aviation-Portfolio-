@@ -6,16 +6,17 @@
     <title>Talha Javed Awan | Aviation Portfolio</title>
     <style>
         :root {
-            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-            --tertiary-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-            --accent-teal: #00d4d4;
+            --primary-gradient: linear-gradient(135deg, #2d3a5f 0%, #3f2f65 100%);
+            --secondary-gradient: linear-gradient(135deg, #8d4fff 0%, #fb5597 100%);
+            --tertiary-gradient: linear-gradient(135deg, #22c1c3 0%, #2c3e50 100%);
+            --accent-teal: #3bf3d6;
             --accent-pink: #ff6b9d;
-            --accent-purple: #667eea;
-            --text-dark: #1a1a2e;
-            --text-light: #555;
-            --bg-light: #f8f9ff;
-            --white: #ffffff;
+            --accent-purple: #8d4fff;
+            --text-dark: #f4f4f8;
+            --text-light: #c8c8d1;
+            --bg-dark: #0b1020;
+            --panel-dark: rgba(15, 22, 42, 0.92);
+            --panel-soft: rgba(24, 34, 58, 0.9);
         }
 
         * {
@@ -29,7 +30,7 @@
             font-family: 'Poppins', 'Segoe UI', sans-serif;
             line-height: 1.7;
             color: var(--text-dark);
-            background: linear-gradient(180deg, #f8f9ff 0%, #f0e4ff 100%);
+            background: radial-gradient(circle at top, #151b2d 0%, #070a16 55%, #02040d 100%);
             min-height: 100vh;
             overflow-x: hidden;
         }
@@ -39,11 +40,11 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
+            background: rgba(12, 18, 36, 0.92);
+            backdrop-filter: blur(12px);
             padding: 15px 30px;
             z-index: 1000;
-            box-shadow: 0 8px 32px rgba(102, 126, 234, 0.1);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
             animation: slideDown 0.6s ease-out;
         }
 
@@ -157,7 +158,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.4) 0%, rgba(245, 87, 108, 0.4) 100%);
+            background: linear-gradient(135deg, rgba(8, 14, 35, 0.7) 0%, rgba(15, 22, 42, 0.82) 100%);
         }
 
         /* Slider Controls */
@@ -175,7 +176,7 @@
             width: 12px;
             height: 12px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.3);
             cursor: pointer;
             transition: all 0.3s ease;
             border: 2px solid transparent;
@@ -188,7 +189,7 @@
         }
 
         .dot:hover {
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.65);
         }
 
         /* Slider Arrows */
@@ -198,8 +199,8 @@
             transform: translateY(-50%);
             width: 50px;
             height: 50px;
-            background: rgba(255, 255, 255, 0.3);
-            border: none;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.18);
             color: white;
             font-size: 24px;
             cursor: pointer;
@@ -438,11 +439,11 @@
 
         /* Experience Cards */
         .experience-item, .edu-item {
-            background: var(--white);
+            background: rgba(20, 30, 52, 0.95);
             padding: 28px;
             border-radius: 15px;
             border-left: 5px solid var(--accent-pink);
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
             transition: all 0.4s ease;
             animation: slideInLeft 0.6s ease-out;
             cursor: pointer;
@@ -556,10 +557,10 @@
 
         /* Project Card */
         .project-card {
-            background: var(--white);
+            background: rgba(20, 30, 52, 0.95);
             padding: 32px;
             border-radius: 15px;
-            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.1);
+            box-shadow: 0 12px 45px rgba(0, 0, 0, 0.45);
             transition: all 0.4s ease;
             margin-top: 30px;
             position: relative;
@@ -637,12 +638,13 @@
 
         /* Footer */
         footer {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background: linear-gradient(135deg, #1c2554 0%, #0d122c 100%);
+            color: var(--text-dark);
             text-align: center;
             padding: 40px;
             margin-top: 80px;
             font-weight: 500;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
         }
 
         /* Animations */
@@ -696,7 +698,26 @@
 <!-- Navigation -->
 <nav>
     <div class="nav-container">
-        <div class="nav-brand">TA</div>
+        <div class="nav-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="250" height="83">
+              <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8"></stop>
+                  <stop offset="100%" stop-color="#4f46e5"></stop>
+                </linearGradient>
+                <style>
+                  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@700&amp;display=swap');
+                  .t1-text { font-family: 'Outfit', sans-serif; font-size: 38px; font-weight: 700; fill: #ffffff; }
+                  .t1-sub { font-family: 'Outfit', sans-serif; font-size: 12px; font-weight: 500; fill: #94a3b8; letter-spacing: 0.3em; }
+                </style>
+              </defs>
+              <polygon points="40,20 65,35 65,65 40,80 15,65 15,35" fill="url(#grad1)" opacity="0.2"></polygon>
+              <polygon points="40,25 60,37 60,63 40,75 20,63 20,37" fill="url(#grad1)"></polygon>
+              <path d="M 30 40 H 50 V 46 H 43 V 60 H 37 V 46 H 30 Z" fill="#ffffff"></path>
+              <text x="85" y="58" class="t1-text">TALHA</text>
+              <text x="88" y="75" class="t1-sub">PORTFOLIO</text>
+            </svg>
+        </div>
         <ul class="nav-links">
             <li><a href="#home">HOME</a></li>
             <li><a href="#about">ABOUT</a></li>
@@ -727,7 +748,7 @@
     </div>
 
     <div class="hero-content">
-        <div class="hero-subtitle">✨ Welcome to my portfolio</div>
+        <div class="hero-subtitle">✨ Hello, I'm</div>
         <h1>Talha Javed Awan</h1>
         <p>Aviation Management Professional & Operations Specialist</p>
     </div>
